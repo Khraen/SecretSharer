@@ -1,0 +1,78 @@
+#title{
+    color: red;
+}
+#break-line{
+    background-color:#205361;
+    border:none;
+    height: 0.04em;;
+    box-shadow: 0 0 8px rgba(0, 229, 255, 0.553);
+    border-radius: 50px;
+    width: 95%;
+    margin-bottom:30px;
+    
+}
+#card-container{
+    border:1px solid #00e5ff;
+    margin:0 auto;
+    margin-top:2%;
+    width:80%;
+    border-radius: 10px;
+    margin-bottom:50px;
+    box-shadow: 0 0 30px rgba(0, 229, 255, 0.45);
+}
+#sub-title{
+    margin: 0% 2.5%;
+    margin-bottom:2%;
+    font-family: 'Orbitron', sans-serif;
+    font-weight:400;
+    letter-spacing: 0.1em;
+}
+.step-container{
+    margin:0% 2.5%;
+    width:95%;
+    display:flex;
+    margin-bottom:50px;
+    align-items: center;
+}
+.step-count{
+    margin:0px;
+    border:1px solid #00e5ff;
+    color:#00e5ff;
+    background-color: transparent;
+    box-shadow: 0 0 8px rgba(0, 229, 255, 0.553);
+    font-family: 'Orbitron', sans-serif;
+    font-size:18px; 
+    padding:10px 15px;
+    align-self: left center;
+
+     
+}
+.step-description-container{    
+    display: flex;
+    flex-direction: column;
+    margin-left:25px;
+    margin-top:15px;
+    
+    
+}
+.step-description-container p{
+}
+.step-description{
+    margin:0;
+    display: inline-block;
+    font-family: 'Orbitron', sans-serif;
+    font-size:20px;
+    white-space: nowrap;
+    margin-bottom:8px; 
+    font-weight:400;
+    letter-spacing: 0.1em;
+
+}
+.sub-description{
+    margin:0;
+    font-family: 'Orbitron', sans-serif;
+    font-size:15px; 
+    font-weight:400;
+    letter-spacing: 0.1em;
+    color:grey;
+}

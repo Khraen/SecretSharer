@@ -1,0 +1,135 @@
+#title1{
+    margin:0px;
+    margin-top:30px;
+    color:#FF0000;
+}
+#title2{
+    margin:0px;
+    margin-top:0px;
+      
+}
+.Title{
+    text-align: center;
+    color: cyan;
+    font-size:70px;
+    font-family: 'Orbitron', sans-serif; 
+    letter-spacing: 0.1em; 
+}
+.Subtext{
+    margin:0px;
+    margin-top:15px;
+    text-align: center;
+    
+    font-size:25px;
+    font-family: 'Orbitron', sans-serif;
+    letter-spacing: 0.1em;  
+
+}
+.Description{
+    text-align: center;
+    color:red;
+}
+#horizontal-bar-1{
+    width:40%;
+    margin-top:20px;
+    background-color:#00e5ff;
+    border:none;
+    height:2px;
+    box-shadow: 0 0 8px rgba(0, 229, 255, 0.45);
+    border-radius: 30px;
+}
+
+
+.card-container {
+    display:flex;
+    flex-direction: row;
+    justify-content: center;
+    gap:50px;
+    height:auto;
+    margin-top:50px;    
+    margin-bottom:50px;
+}
+
+#horizontal-bar-2{
+    width:60%;
+    margin-top:20px;
+    background-color:#00e5ff;
+    border:none;
+    height:2px;
+    box-shadow: 0 0 8px rgba(0, 229, 255, 0.45);
+    border-radius: 30px;
+}
+#message-card, #file-card{
+
+    border:solid 1px #00e5ff;
+    text-align: center;
+    
+
+}
+
+
+.card-header{
+    font-size: 2.5em;
+    font-family: 'Orbitron', sans-serif; 
+    margin:0px;
+    margin-top:25px;
+    margin-left:40px;
+    margin-right:40px;    
+
+}
+.card-description{
+    width:90%;
+    overflow-wrap: break-word;
+    font-size:1.2em;
+    font-family: 'Orbitron', sans-serif;
+}
+
+.btn-shortcut{
+    width:80%;
+    background-color: transparent;
+    color:cyan;
+    font-size: 1.5em;
+    font-family: 'Orbitron', sans-serif;
+    border-radius:10px;
+    padding-top:10px;
+    padding-bottom:10px;
+    margin-bottom:20px;
+    border:1px solid;
+    cursor:pointer;
+}
+.btn-shortcut:hover{
+    background-color: cyan;
+    color:black;   
+}
+.btn-shortcut:active{
+    background-color: rgb(0, 215, 215);;
+}
+#decrypt-description{
+    text-align:center;
+    font-family: 'Orbitron', sans-serif;
+    font-size:25px;
+    
+}
+#try-it-button{
+    background-color: transparent;
+    color:Cyan;
+    border-color: cyan;
+    font-family: 'Orbitron', sans-serif;
+    border:1px solid;   
+    align-items: center;
+    font-size: 2.0rem;
+    display:block;
+    margin: 0 auto;          /* 0 top/bottom margin, auto left/right */
+    margin-top: 50px;
+    padding: 10px 30px;
+    cursor: pointer;
+    border-radius:10px;
+
+}
+#try-it-button:hover{
+    background-color: cyan;
+    color:black;
+}
+#try-it-button:active{
+    background-color: rgb(0, 215, 215);;
+}
