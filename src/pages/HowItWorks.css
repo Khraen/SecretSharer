@@ -76,3 +76,43 @@
     letter-spacing: 0.1em;
     color:grey;
 }
+#card-container {
+    width: min(900px, 92%);
+}
+
+.step-description {
+    white-space: normal;
+    overflow-wrap: anywhere;
+    font-size: clamp(1rem, 2vw, 20px);
+}
+
+.step-description-container {
+    min-width: 0;
+}
+
+#sub-title {
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 600px) {
+    .step-container {
+        align-items: flex-start;
+        margin-bottom: 30px;
+    }
+
+    .step-description-container {
+        margin-left: 15px;
+        margin-top: 0;
+    }
+
+    .step-count {
+        flex-shrink: 0;
+        font-size: 14px;
+        padding: 8px 12px;
+    }
+
+    .sub-description {
+        font-size: 13px;
+        overflow-wrap: anywhere;
+    }
+}

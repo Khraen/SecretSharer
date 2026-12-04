@@ -1,0 +1,56 @@
+/* Make the title adjust to screen width */
+.Title {
+    font-size: clamp(2rem, 5vw, 70px);
+}
+
+/* Allow cards to fit available space */
+.card-container {
+    flex-wrap: wrap;
+    padding: 0 20px;
+}
+
+#message-card,
+#file-card {
+    flex: 1 1 300px;
+    min-width: 0;
+    max-width: 500px;
+}
+
+.card-header {
+    font-size: clamp(1.3rem, 3vw, 2.5rem);
+    margin-left: 15px;
+    margin-right: 15px;
+}
+
+.Subtext {
+    font-size: clamp(0.9rem, 2.5vw, 25px);
+}
+
+@media (max-width: 600px) {
+    .card-container {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 20px;
+    }
+
+    #message-card,
+    #file-card {
+        flex: none;
+        width: 100%;
+        max-width: none;
+    }
+
+    #decrypt-description {
+        font-size: 18px;
+        padding: 0 15px;
+    }
+
+    #try-it-button {
+        font-size: 1.25rem;
+        max-width: 90%;
+    }
+
+    .btn-shortcut {
+        font-size: 1rem;
+    }
+}

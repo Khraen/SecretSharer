@@ -7,6 +7,7 @@
     font-size:4rem;
     margin:0px;
     margin-top:30px;
+    
 
 }
 #sub-text{
@@ -158,4 +159,64 @@
   color: #00e5ff;
   stroke-width: 2.5px;
   flex-shrink: 0;
+}
+#title {
+    font-size: clamp(1.8rem, 5vw, 4rem);
+    padding: 0 15px;
+    overflow-wrap: anywhere;
+}
+
+#sub-text {
+    padding: 0 15px;
+}
+
+#what-can-you-protect-header {
+    font-size: clamp(1rem, 2.5vw, 1.5rem);
+}
+
+@media (max-width: 850px) {
+    .wrapper {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .little-box {
+        width: 100%;
+        min-width: 0;
+    }
+}
+
+@media (max-width: 480px) {
+    .little-box {
+        padding: 10px;
+    }
+
+    .little-box-inner-div {
+        padding: 10px;
+        min-width: 0;
+    }
+
+    .little-box-inner-div h1 {
+        font-size: 1rem;
+        overflow-wrap: anywhere;
+    }
+
+    #folder-icon,
+    #message-icon {
+        width: 45px;
+        height: 45px;
+    }
+
+    #vertical-hr {
+        margin: 5px;
+    }
+
+    #break2,
+    #break3 {
+        display: none;
+    }
+
+    .about-box-header {
+        font-size: 1.2rem;
+    }
 }

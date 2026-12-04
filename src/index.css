@@ -29,3 +29,16 @@ body {
   /* 4. Keeps the grid locked in place behind content when scrolling */
   background-attachment: fixed;
 }
+html {
+    width: 100%;
+}
+
+body {
+    width: 100%;
+    overflow-x: clip;
+}
+
+img,
+svg {
+    max-width: 100%;
+}

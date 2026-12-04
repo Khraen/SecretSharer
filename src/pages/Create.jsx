@@ -1,10 +1,17 @@
+
 import { useState } from "react";
+import { useSearchParams } from "react-router-dom";
 
 import CreateSecretForm from "../Components/CreateSecretForm.jsx";
 import EncryptSecretForm from "../Components/EncryptSecretForm.jsx";
 
 function Create() {
-    const [mode, setMode] = useState("text");
+
+    const [searchParams] = useSearchParams();
+
+    const [mode, setMode] = useState(
+        searchParams.get("mode") === "file" ? "file" : "text"
+    );
 
     return (
         <>
